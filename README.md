@@ -225,6 +225,7 @@ Automated Test Results:
 Displays the final execution of the AgentGuard automated test suite, demonstrating successful validation of its authentication, authorization, sandboxing, prompt injection protection, rate limiting, tool validation, and audit functionality.
 
 <img width="1719" height="746" alt="{87CD9EDE-F434-49EF-B6F9-299800B08F65}" src="https://github.com/user-attachments/assets/4aeea558-6895-4a92-8f6f-3e677b6e227e" />
+<img width="1694" height="483" alt="{FA5D3BDA-D207-4641-A00A-EC71F7EA53D6}" src="https://github.com/user-attachments/assets/90c93cff-ccf2-4f43-aabe-87d6acad1436" />
 
 
 
