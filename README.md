@@ -1,4 +1,5 @@
 🛡️ AgentGuard
+
 A Security Framework for AI Agents
 
 AgentGuard is a Python-based security framework designed to protect AI agents from unauthorized tool execution, privilege escalation, prompt injection, and excessive requests.
@@ -6,6 +7,7 @@ AgentGuard is a Python-based security framework designed to protect AI agents fr
 It introduces a dedicated security layer between AI agents and the resources they can access, ensuring that every tool operation is validated, authorized, and monitored.
 
 🚀 Features
+
 Agent Authentication: Server-controlled agent identity verification.
 RBAC: Role-Based Access Control.
 ABAC: Attribute-Based Access Control.
@@ -16,6 +18,7 @@ Tool Validation: Validates tool names, parameters, and request structures.
 Rate Limiting: Limits excessive requests per agent.
 Audit Logging: Records security decisions using SQLite.
 Security Dashboard: Visualizes security events and monitoring data through Streamlit.
+
 🧰 Technology Stack
 Technology	Purpose
 Python 3.14	Core development
