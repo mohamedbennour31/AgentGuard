@@ -202,6 +202,7 @@ Displays successful tests for tool request validation and rate limiting. AgentGu
 <img width="801" height="276" alt="{B376C5E5-8F8C-4EEB-94BF-09B67726AC65}" src="https://github.com/user-attachments/assets/b8244128-d49d-474b-8f1a-cddccf48ddac" />
 
 Rate limiting:
+
 <img width="836" height="269" alt="{42AD600D-F643-4FCE-A020-53F70644EF6C}" src="https://github.com/user-attachments/assets/cb93bd55-9410-438a-9f6d-4421642c04dc" />
 
 Audit logs:
