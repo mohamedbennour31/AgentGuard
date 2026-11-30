@@ -317,3 +317,50 @@ The project highlights an important principle:
 > Agents should not be trusted with unrestricted access simply because they are designed to be helpful. Their actions must be validated, authorized, restricted, and monitored.
 
 AgentGuard provides a practical demonstration of this approach.
+
+Authentication:
+Demonstrates successful AgentGuard authentication using a valid agent API key. The system verifies the supplied credential and identifies the authenticated agent before allowing access to protected functionality.
+<img width="491" height="203" alt="{3B3C691A-3821-4C77-B2CE-E9CEA9E5AEAA}" src="https://github.com/user-attachments/assets/9411aca6-5f0d-4ded-8f7e-f1bfca9dbc93" />
+
+Unauthorized access test:
+Shows the authorization system blocking a basic agent from accessing confidential resources. Role and attribute-based policies enforce the principle of least privilege.
+<img width="803" height="278" alt="{92549E88-EE98-4678-BE3D-C8B630404C70}" src="https://github.com/user-attachments/assets/28995377-9884-4ae0-8435-1f23d2395272" />
+
+File sandbox:
+Displays the successful execution of sandbox security tests, covering permitted file access, confidential file restrictions, path traversal prevention, absolute path rejection, and unknown file handling.
+<img width="836" height="258" alt="{FD478727-6858-40BD-AEE0-2A1F68ECA7E1}" src="https://github.com/user-attachments/assets/2d9793e1-b3fc-406e-b1bc-ea225be8250c" />
+Prompt injection:
+Shows the automated tests validating AgentGuard's ability to detect and block suspicious instructions embedded in external content while preserving legitimate content.
+<img width="834" height="258" alt="{53768881-8807-4522-A9BA-F83E03E9C4D8}" src="https://github.com/user-attachments/assets/6e98679e-5fb0-4960-9f8f-ee15e1f3f348" />
+
+Tool validation :
+Displays successful tests for tool request validation and rate limiting. AgentGuard rejects unknown tools, unexpected parameters, invalid requests, and excessive requests.
+<img width="801" height="276" alt="{B376C5E5-8F8C-4EEB-94BF-09B67726AC65}" src="https://github.com/user-attachments/assets/b8244128-d49d-474b-8f1a-cddccf48ddac" />
+
+Rate limiting:
+<img width="836" height="269" alt="{42AD600D-F643-4FCE-A020-53F70644EF6C}" src="https://github.com/user-attachments/assets/cb93bd55-9410-438a-9f6d-4421642c04dc" />
+
+Audit logs:
+Shows recorded security events stored in the SQLite audit database, including timestamps, agent identities, requested tools, authorization decisions, and reasons for blocked operations.
+<img width="1211" height="734" alt="{624A6ACC-8921-4F2D-BC7C-7C45663FDB50}" src="https://github.com/user-attachments/assets/7da918c6-8b6d-4c9c-969f-1d3ece6562e6" />
+
+Security dashboard:
+Displays the AgentGuard Streamlit dashboard, providing a visual overview of security activity, including total events, allowed operations, blocked operations, and agent activity.
+<img width="1715" height="724" alt="{1CBA451A-7133-49DF-8758-BE350DBD9024}" src="https://github.com/user-attachments/assets/3f51935a-7f1c-48b5-b5d4-275e87fbafa3" />
+
+<img width="1635" height="504" alt="{29DDA61A-133B-4D65-ACA7-776089CBF1D4}" src="https://github.com/user-attachments/assets/52e1fadb-19eb-415e-b057-e38cefe40bfc" />
+
+<img width="1565" height="452" alt="{DD70ACD6-A3C7-4304-A374-2C56EC8512C7}" src="https://github.com/user-attachments/assets/512dc376-f7af-4445-90c1-0cecf89bc7e4" />
+
+<img width="1716" height="642" alt="{CB8F4819-FFD3-4A57-8CA0-004CD218EB19}" src="https://github.com/user-attachments/assets/8f887647-40e7-430a-a13d-4c44c38cbb80" />
+
+Automated Test Results:
+Displays the final execution of the AgentGuard automated test suite, demonstrating successful validation of its authentication, authorization, sandboxing, prompt injection protection, rate limiting, tool validation, and audit functionality.
+<img width="1719" height="746" alt="{87CD9EDE-F434-49EF-B6F9-299800B08F65}" src="https://github.com/user-attachments/assets/4aeea558-6895-4a92-8f6f-3e677b6e227e" />
+
+
+
+
+
+
+
